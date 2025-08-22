@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KITTIPONG006</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Orbitron Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background: linear-gradient(135deg, #0a0f1c, #1a1f35, #000);
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        /* Navbar Neon */
+        .navbar {
+            background: rgba(255, 255, 255, 0.05) !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .navbar-brand {
+            color: cyan !important;
+            text-shadow: 0 0 15px cyan;
+            font-weight: bold;
+        }
+
+        .navbar-nav .nav-link {
+            color: #fff !important;
+            position: relative;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -3px;
+            width: 100%;
+            height: 2px;
+            background: cyan;
+            transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+
+        .navbar-nav .nav-link:hover::after {
+            transform: scaleX(1);
+        }
+
+        /* Header Title */
+        header h1 {
+            font-size: 3rem;
+            color: cyan;
+            text-shadow: 0 0 20px cyan, 0 0 40px #0ff;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px cyan;
+            }
+
+            to {
+                text-shadow: 0 0 25px cyan, 0 0 50px #0ff;
+            }
+        }
+
+        /* Carousel */
+        .carousel-item img {
+            height: 400px;
+            object-fit: cover;
+        }
+
+        /* Card Neon Style */
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            transition: 0.3s;
+            backdrop-filter: blur(8px);
+            color: #fff;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 0 25px cyan;
+        }
+
+        .card-title {
+            color: cyan;
+            text-shadow: 0 0 15px cyan;
+        }
+
+        /* Form */
+        .form-control {
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: #fff;
+        }
+
+        .form-control:focus {
+            box-shadow: 0 0 10px cyan;
+        }
+
+        .btn-primary {
+            background: cyan;
+            border: none;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .btn-primary:hover {
+            background: #0ff;
+            box-shadow: 0 0 15px cyan;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+            color: #ccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">KITTIPONG Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="text-center py-5">
+        <h1 class="fw-bold">นายกิตติพงศ์ จันทชิต</h1>
+        <p class="fw-bold">My Portfolio</p>
+    </header>
+
+    </header>
+
+    <!-- Home (Carousel) -->
+    <section id="home" class="mb-5">
+        <div id="portfolioCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/banner.png" class="d-block w-100 h-100" alt="ภาพ 1">
+                    <br></br>
+                    <br></br>
+                    <br></br>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Welcome to My Portfolio</h5>
+                        <p>ยินดีต้อนรับ</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/banner2.png" class="d-block w-100 h-100" alt="ภาพ 2">
+                    <br></br>
+                    <br></br>
+                    <br></br>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>GOOD LUCK</h5>
+                        <p>ขอให้ทุกคนโชคดี</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/banner3.png" class="d-block w-100 h-100" alt="ภาพ 3">
+                    <br></br>
+                    <br></br>
+                    <br></br>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>KITTIPONG</h5>
+                        <p>ขอให้สนุก</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">ความสามารถ (Skills)</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">CODE HTML</h5>
+                            <p class="card-text">ผมสามารถเขียนโค้ดได้โดยการเขียนที่ดูเรียบง่าย และมีผลงานเป็นของตนเอง
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">CAMERA MAN</h5>
+                            <p class="card-text">ผมถ่ายรูปสวยและมีความสามารถทางด้านนี้พอสมควร
+                                และเคยถ่ายรูปให้กับงานต่างๆ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Video editing</h5>
+                            <p class="card-text">ผมเคยถ่าย mv เพลง และ Podcast ผลงานของผมจะอยู่ในยูทูปและ
+                                ทั้งฟหมดนั้นผมเป็นคนตัดต่อและมีเพื่อนๆในทีมช่วยด้วย</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">music</h5>
+                            <p class="card-text">ผมเล่นดนตรีได้นิดหน่อยครับพอเล่นได้ และชอบดนตรีมากๆ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">ผลงานของฉัน</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card h-100">
+                        <img src="img/ผลงาน.jpg" class="card-img-top" alt="ผลงาน 1">
+                        <div class="card-body">
+                            <h5 class="card-title">คลิป MV </h5>
+                            <p class="card-text">https://youtu.be/RDTIv31bgPw?si=IQ-GPl1oiSv4zxtV</p>
+                            <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card h-100">
+                        <img src="img/ผลงาน2.png" class="card-img-top" alt="ผลงาน 2">
+                        <div class="card-body">
+                            <h5 class="card-title">คลิป Podcast</h5>
+                            <p class="card-text">https://youtu.be/1I94U2Mu_Bc?si=Oo_S72A4v9Ab_yUM</p>
+                            <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card h-100">
+                        <img src="img/ผลงาน3.jpg" class="card-img-top" alt="ผลงาน 3">
+                        <div class="card-body">
+                            <h5 class="card-title">ถ่ายงาน</h5>
+                            <p class="card-text">https://www.facebook.com/Paintballparkpattaya</p>
+                            <a href="#" class="btn btn-primary">ดูโปรเจกต์</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Me</h2>
+            <form>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="firstName" class="form-label">ชื่อ</label>
+                        <input type="text" class="form-control" id="firstName" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="lastName" class="form-label">นามสกุล</label>
+                        <input type="text" class="form-control" id="lastName" required>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">อีเมล</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">ข้อความ</label>
+                    <textarea class="form-control" id="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">ส่งข้อความ</button>
+            </form>
+        </div>
+        <div class="container">
+            <h2 class="text-center mb-1">ช่องทางติดต่อ</h2>
+            <br></br>
+            <p style="text-align: center;">เบอร์ติดต่อ : 062-260-xxxx</p>
+            <p style="text-align: center;">email : kittipong99g@gmail.com</p>
+            <p style="text-align: center;">FB : kittipong CT</p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>My Portfolio.KITTIPONG006.</p>
+    </footer>
+
+</body>
+
+</html>
